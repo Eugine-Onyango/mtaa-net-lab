@@ -13,3 +13,9 @@ cat << 'EOF' >> NOTES.md
   4. **Acknowledge:** Caretaker confirms, sets the lease time (`1h`), and records it in `mtaa-leases.txt`.
 - **Real-World Troubleshooting Win:** `ufw` firewall blocked UDP port 67 until we allowed traffic on `veth-srv` (`sudo ufw allow in on veth-srv`).
 EOF
+- **What it does:** Translates human-friendly domain names (like `files.mtaa.local`) into computer-friendly IP addresses (`192.168.50.1`).
+- **Dual Analogy:** Phone Contacts App / Saving your boda guy as "Brayo Boda" instead of cramming `0722-489-102`.
+- **Key Concepts:**
+  - **A Record:** Maps a domain name to an IPv4 address. (`AAAA` is for IPv6!)
+  - **Port 53:** The official counter window where DNS servers listen for lookups.
+- **Tools Tested:** `dig` and `nslookup` from `tenant1` against our `dnsmasq` DNS server at `192.168.50.1`.
