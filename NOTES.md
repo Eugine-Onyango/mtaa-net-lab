@@ -19,3 +19,10 @@ EOF
   - **A Record:** Maps a domain name to an IPv4 address. (`AAAA` is for IPv6!)
   - **Port 53:** The official counter window where DNS servers listen for lookups.
 - **Tools Tested:** `dig` and `nslookup` from `tenant1` against our `dnsmasq` DNS server at `192.168.50.1`.
+## Sprint 3: FTP (The Digital Parcel Office)
+- **What it does:** Transfers files between a client and server using `get` (download) and `put` (upload).
+- **Dual Analogy:** Digital post office drop-box / EasyCoach parcel office in town.
+- **The 2 Doors (Ports):**
+  - **Port 21 (Control Channel):** Front counter where you log in and send commands.
+  - **Port 20 (Data Channel):** Back loading bay where the actual file travels.
+- **CyberSec Note:** Plain FTP is unencrypted (passwords travel in plain text!). Real-world networks use **SFTP** or **FTPS** instead.
